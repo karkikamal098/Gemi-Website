@@ -19,7 +19,9 @@ When the App Store listing is live, search for "Coming soon to the Shopify App S
 
 ## App screens on the home page
 
-The four screens in `index.html` (`class="screen"`) are HTML copies of GemiGPT's Home, draft review, AI visibility and traffic pages with sample numbers. Replace each one with a real screenshot when you have it, for example `<img src="assets/home.png" alt="..." width="1200" height="800">`.
+The four app pictures in `index.html` are in `assets/screens/` (one wide and one `-phone` version each) and show sample numbers. Replace them with real screenshots when you have them.
+
+Public addresses have no `.html`: `features.html` is served at `/features`. `cleanUrls` in `vercel.json` does this and redirects the old addresses, so write links as `/features`.
 
 ## Files
 
