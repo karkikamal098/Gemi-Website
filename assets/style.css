@@ -91,6 +91,17 @@ main > section.wrap:not(.hero) { margin-top: var(--gap); }
 .flip > :first-child { order: 2; }
 .flip { grid-template-columns: 1.25fr 1fr; }
 
+
+/* What is GemiGPT? */
+.about { display: grid; grid-template-columns: 1fr 1.15fr; gap: 2rem clamp(2rem, 5vw, 4.5rem); align-items: start; }
+.about h2 { font-size: clamp(1.6rem, 2.7vw, 2.1rem); }
+.about .lead { font-size: 1.25rem; line-height: 1.45; font-weight: 550; color: var(--ink); margin: 0.9rem 0 1.1rem; }
+.facts { margin: 0; background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 0.5rem 1.6rem; }
+.facts div { display: grid; grid-template-columns: 6rem 1fr; gap: 1rem; padding: 0.95rem 0; border-top: 1px solid var(--line); }
+.facts div:first-child { border-top: 0; }
+.facts dt { font-weight: 650; color: var(--ink); }
+.facts dd { margin: 0; line-height: 1.5; }
+
 /* Tables */
 table { border-collapse: collapse; width: 100%; font-size: 1rem; line-height: 1.45; }
 th, td { text-align: left; vertical-align: top; padding: 0.8rem 1rem 0.8rem 0; border-bottom: 1px solid var(--line); }
@@ -144,7 +155,7 @@ details p { margin: 0 2.5rem 1.25rem 0; }
 .prose li { margin-bottom: 0.5rem; }
 
 @media (max-width: 56rem) {
-  .hero, .split, .pair, .feature-layout { grid-template-columns: minmax(0, 1fr); }
+  .hero, .split, .pair, .about, .feature-layout { grid-template-columns: minmax(0, 1fr); }
   .plans { grid-template-columns: 1fr; }
   .grid { grid-template-columns: 1fr 1fr; }
   .flip > :first-child { order: 0; }
@@ -157,6 +168,8 @@ details p { margin: 0 2.5rem 1.25rem 0; }
   .logo svg { width: 24px; height: 24px; }
   .site-header .button { display: none; }
   .grid, .foot { grid-template-columns: 1fr; }
+  .facts { padding: 0.35rem 1.15rem; }
+  .facts div { grid-template-columns: 1fr; gap: 0.15rem; }
   .grid { gap: 0.75rem; }
   .compare { min-width: 0; font-size: 0.875rem; }
   .compare th:first-child { width: 34%; }
