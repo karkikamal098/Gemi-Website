@@ -20,7 +20,7 @@ Styles are in `assets/style.css`, which you edit directly.
 
 ## Hosting on Vercel
 
-Import this repo in Vercel with the framework preset "Other" and no build command. Every push to `main` then goes live by itself. `vercel.json` sets caching and security headers; `.vercelignore` keeps this README and `tools/` off the public site. `www.gemigpt.com` is the main domain; `gemigpt.com` redirects to it.
+Import this repo in Vercel with the framework preset "Other" and no build command. Every push to `main` then goes live by itself. `vercel.json` sets caching and security headers; `.vercelignore` keeps this README and `tools/` off the public site. `www.gemigpt.com` is the main domain; `gemigpt.com` and Vercel's own address, `gemi-website-azure.vercel.app`, redirect to it, so search engines list only one.
 
 ## Before the App Store launch
 
