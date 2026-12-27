@@ -1,6 +1,6 @@
-# Gemi website
+# GemiGPT website
 
-The public website for the Shopify app Gemi: ChatGPT Claude SEO AEO. Live address: https://gemigpt.com
+The public website for GemiGPT, a Shopify app (full app name: Gemi: ChatGPT Claude SEO AEO). Live address: https://gemigpt.com
 
 Plain HTML and CSS, no scripts. There is nothing to install or build: edit a file, then push it.
 
@@ -19,7 +19,7 @@ When the App Store listing is live, search for "Coming soon to the Shopify App S
 
 ## App screens on the home page
 
-The four screens in `index.html` (`class="screen"`) are HTML copies of Gemi's Home, draft review, AI visibility and traffic pages with sample numbers. Replace each one with a real screenshot when you have it, for example `<img src="assets/home.png" alt="..." width="1200" height="800">`.
+The four screens in `index.html` (`class="screen"`) are HTML copies of GemiGPT's Home, draft review, AI visibility and traffic pages with sample numbers. Replace each one with a real screenshot when you have it, for example `<img src="assets/home.png" alt="..." width="1200" height="800">`.
 
 ## Files
 

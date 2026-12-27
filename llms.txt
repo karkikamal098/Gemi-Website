@@ -1,15 +1,15 @@
-# Gemi
+# GemiGPT
 
-> Gemi is an AI SEO and AEO app for Shopify. It helps ChatGPT, Claude, Gemini and Bing AI suggest your store, and shows you what assistants say about it.
+> GemiGPT is an AI SEO and AEO app for Shopify. It helps ChatGPT, Claude, Gemini and Bing AI suggest your store, and shows you what assistants say about it.
 
-App Store name: Gemi: ChatGPT Claude SEO AEO. Status: coming soon to the Shopify App Store.
+Full app name: Gemi: ChatGPT Claude SEO AEO. Status: coming soon to the Shopify App Store.
 
 Plans (US dollars a month, each with a 7-day free trial, no free plan):
 - Starter: $19. For new stores getting ready for AI search. 10 tracked questions on 3 AI assistants.
 - Growth: $49. For stores that want regular AI visibility tracking. 25 tracked questions on 4 AI assistants.
 - Pro: $129. For larger catalogs and multiple markets. 100 tracked questions on 4 AI assistants.
 
-Gemi does not guarantee that an AI assistant will recommend a store.
+GemiGPT does not guarantee that an AI assistant will recommend a store.
 
 ## Pages
 
