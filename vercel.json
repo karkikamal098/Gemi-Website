@@ -4,6 +4,12 @@
   "trailingSlash": false,
   "redirects": [
     {
+      "source": "/",
+      "has": [{ "type": "host", "value": "gemi-website-azure.vercel.app" }],
+      "destination": "https://www.gemigpt.com/",
+      "permanent": true
+    },
+    {
       "source": "/:path*",
       "has": [{ "type": "host", "value": "gemi-website-azure.vercel.app" }],
       "destination": "https://www.gemigpt.com/:path*",
