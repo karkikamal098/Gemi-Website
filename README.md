@@ -35,3 +35,7 @@ Public addresses have no `.html`: `features.html` is served at `/features`. `cle
 To preview locally, run `python -m http.server` in this folder and open http://localhost:8000.
 
 The font is Schibsted Grotesk, under the SIL Open Font License (`assets/fonts/OFL.txt`).
+
+## IndexNow
+
+`e2d8360ec2a963173e175f136f8105f6.txt` proves to Bing, Yandex, Naver, Seznam and Yep that page updates come from this site. Keep it in the root folder and don't rename it.
