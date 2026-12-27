@@ -2,28 +2,20 @@
 
 The public website for the Shopify app Gemi: ChatGPT Claude SEO AEO. Live address: https://gemigpt.com
 
-Plain HTML and CSS with one small script. There is nothing to install or build: edit a file, push it, and upload the folder to any web host.
+Plain HTML and CSS with one small script. There is nothing to install or build: edit a file, then push it.
 
-## Fill in before launch
+## Hosting on Vercel
 
-Search the project for these and replace them (Ctrl+Shift+H in VS Code):
+Import this repo in Vercel with the framework preset "Other" and no build command. Every push to `main` then goes live by itself. `vercel.json` sets caching and security headers; `.vercelignore` keeps this README off the public site. Add `gemigpt.com` under the project's Domains settings.
 
-| Find | Replace with | Used in |
-| --- | --- | --- |
-| `[support email]` | Support address | support, privacy, terms |
-| `[business name]` | Legal or trading name | privacy, terms |
-| `[business address]` | Business address | privacy, terms |
-| `[server location]` | Country of the Hetzner server | privacy |
-| `[country]` | Country whose law applies | terms |
-
-Each one is wrapped in `<span class="blank">`, which draws a red dashed line under it. Remove the span when you fill it in.
+## Before the App Store launch
 
 When the App Store listing is live, search for "Coming soon to the Shopify App Store" and replace it with a link to the listing (`index.html`, `pricing.html`, `llms.txt`).
 
 ## Keep in step with the app
 
 - Prices and limits come from `app/lib/plans.ts` in the app repo. They appear in `pricing.html`, `index.html` and `llms.txt`.
-- The privacy policy matches `app/lib/legal/privacy.ts`, plus a short section about this website.
+- The privacy policy matches `app/lib/legal/privacy.ts`, plus a short section about this website. Use the same details in the app's `.env`: `LEGAL_NAME`, `LEGAL_ADDRESS` and `SUPPORT_EMAIL`.
 
 ## Files
 

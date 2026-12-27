@@ -165,7 +165,6 @@ details p { margin: 0 2.5rem 1.25rem 0; }
 .prose > * { max-width: 46rem; }
 .prose h2 { font-size: 1.5rem; margin: 2.5rem 0 0.75rem; }
 .prose li { margin-bottom: 0.5rem; }
-.blank { border-bottom: 2px dashed var(--red); }
 
 @media (max-width: 56rem) {
   .hero-top, .split, .answer, .feature-layout { grid-template-columns: minmax(0, 1fr); }
