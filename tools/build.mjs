@@ -18,7 +18,7 @@ const LEGAL_DATE = "2026-12-27"; // the date shown on the privacy policy and ter
 // The day each page's content last changed, for the sitemap. Change a date only when that page really changes.
 const UPDATED = { "index.html": "2026-12-28", "features.html": "2026-12-28", "pricing.html": "2026-12-28", "support.html": "2026-12-28", "privacy.html": "2026-12-27", "terms.html": "2026-12-27" };
 // What GemiGPT is, in the same words everywhere: home page, llms.txt and every site that lists the app.
-const WHAT = "GemiGPT is a Shopify app that scores a store's products for AI search, drafts missing product text for the merchant to approve, and tracks whether ChatGPT, Gemini, Perplexity and Claude name the store.";
+const WHAT = "GemiGPT is a Shopify app that scores how ready a store is for AI search, drafts missing product text for the merchant to approve, and tracks whether ChatGPT, Gemini, Perplexity and Claude name the store.";
 const OG_ALT = "GemiGPT logo above the words “Improve your Shopify store’s visibility in AI search”";
 const ORG = { "@id": `${DOMAIN}/#organization` };
 const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
@@ -163,8 +163,8 @@ const faqHtml = (items) => `<div class="faq">\n${items.map(([q, a]) => `      <d
 const faqLd = (items) => ({ "@type": "FAQPage", mainEntity: items.map(([q, a]) => ({ "@type": "Question", name: q, acceptedAnswer: { "@type": "Answer", text: a.replace(/<[^>]+>/g, "") } })) });
 
 const FACTS = [
-  ["Checks", "12 things on every product, such as the description, category and image alt text, plus your store setup"],
-  ["Drafts", "Descriptions, page titles, meta descriptions and alt text. Nothing changes until you approve it"],
+  ["Checks", "12 things on every product, plus your store setup: blocked AI crawlers, structured data, password protection and <code>llms.txt</code>"],
+  ["Drafts", "Product descriptions, page titles, meta descriptions and alt text. FAQ pages and buying guides on Growth and Pro. Nothing changes until you approve it"],
   ["Tracks", "Whether ChatGPT, Gemini, Perplexity and Claude name your store, and where you sit in the list"],
   ["Counts", "Visits, orders and revenue from eight AI assistants, including Copilot"],
   ["Works in", "Your Shopify admin. It adds structured data without editing your theme files"],
@@ -175,7 +175,7 @@ page({
   file: "index.html", title: "GemiGPT: AI SEO and AEO app for Shopify stores", desc: HOME_DESC,
   jsonld: [
     { "@type": "Organization", ...ORG, name: "GemiGPT", url: `${DOMAIN}/`, logo: `${DOMAIN}/assets/icon-512.png`, email: EMAIL,
-      description: `The team behind GemiGPT, a Shopify app that scores a store's products for AI search, drafts missing product text for approval, and tracks whether ChatGPT, Gemini, Perplexity and Claude name the store.`,
+      description: `The team behind GemiGPT, a Shopify app that scores how ready a store is for AI search, drafts missing product text for approval, and tracks whether ChatGPT, Gemini, Perplexity and Claude name the store.`,
       sameAs: ["https://peerpush.com/p/gemigpt"] },
     { "@type": "WebSite", "@id": `${DOMAIN}/#website`, name: "GemiGPT", url: `${DOMAIN}/`, publisher: ORG },
     { "@type": "SoftwareApplication", "@id": `${DOMAIN}/#app`, name: "GemiGPT", alternateName: FULL, applicationCategory: "BusinessApplication", operatingSystem: "Web", description: HOME_DESC, url: `${DOMAIN}/`,
@@ -201,9 +201,9 @@ page({
   <div class="wrap about">
     <div>
       <h2>What is GemiGPT?</h2>
-      <p class="lead">GemiGPT is a Shopify app that gets your products ready for AI search.</p>
-      <p>When a shopper asks ChatGPT what to buy, it works from the product data it can read. If your descriptions, categories or image text are missing, it has little to go on.</p>
-      <p>GemiGPT finds those gaps and drafts the missing text for you to approve. Then it asks the AI assistants your shoppers' questions and shows you whether they name your store.</p>
+      <p class="lead">GemiGPT is a Shopify app that gets your store ready for AI search.</p>
+      <p>When a shopper asks ChatGPT what to buy, it works from what it can read about your store. If product details are missing, or your store blocks AI crawlers, it has little to go on.</p>
+      <p>GemiGPT checks every product and your store setup, and drafts the missing text for you to approve. It can also write FAQ pages and buying guides. Then it asks the AI assistants your shoppers' questions and shows you whether they name your store.</p>
     </div>
     <dl class="facts">
 ${FACTS.map(([k, v]) => `      <div><dt>${k}</dt><dd>${v}</dd></div>`).join("\n")}
