@@ -2,7 +2,7 @@
 
 The public website for the Shopify app Gemi: ChatGPT Claude SEO AEO. Live address: https://gemigpt.com
 
-Plain HTML and CSS with one small script. There is nothing to install or build: edit a file, then push it.
+Plain HTML and CSS, no scripts. There is nothing to install or build: edit a file, then push it.
 
 ## Hosting on Vercel
 
@@ -24,7 +24,6 @@ When the App Store listing is live, search for "Coming soon to the Shopify App S
 | `index.html`, `features.html`, `pricing.html`, `support.html` | Main pages |
 | `privacy.html`, `terms.html`, `404.html` | Legal and error pages |
 | `assets/style.css` | All styles |
-| `assets/answers.js` | Switches the example answers on the home page |
 | `sitemap.xml`, `robots.txt`, `llms.txt` | For search engines and AI crawlers |
 
 To preview locally, run `python -m http.server` in this folder and open http://localhost:8000.
