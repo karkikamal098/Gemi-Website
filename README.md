@@ -17,6 +17,10 @@ When the App Store listing is live, search for "Coming soon to the Shopify App S
 - Prices and limits come from `app/lib/plans.ts` in the app repo. They appear in `pricing.html`, `index.html` and `llms.txt`.
 - The privacy policy matches `app/lib/legal/privacy.ts`, plus a short section about this website. Use the same details in the app's `.env`: `LEGAL_NAME`, `LEGAL_ADDRESS` and `SUPPORT_EMAIL`.
 
+## App screens on the home page
+
+The four screens in `index.html` (`class="screen"`) are HTML copies of Gemi's Home, draft review, AI visibility and traffic pages with sample numbers. Replace each one with a real screenshot when you have it, for example `<img src="assets/home.png" alt="..." width="1200" height="800">`.
+
 ## Files
 
 | File | What it is |

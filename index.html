@@ -13,7 +13,7 @@
 <meta property="og:url" content="https://gemigpt.com/">
 <meta property="og:image" content="https://gemigpt.com/assets/og.png">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#FFFFFF">
+<meta name="theme-color" content="#FF8A2B">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="assets/icon-180.png">
 <link rel="preload" href="assets/fonts/schibsted-grotesk.woff2" as="font" type="font/woff2" crossorigin>
@@ -132,79 +132,201 @@
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-header">
   <div class="wrap bar">
-    <a class="logo" href="index.html" aria-label="Gemi home">Gemi</a>
+    <a class="logo" href="index.html" aria-label="Gemi home"><svg viewBox="0 0 64 64" width="28" height="28" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#FF8A2B"/><path d="M46 22.5A16.5 16.5 0 1 0 48.5 34H34" fill="none" stroke="#1C1917" stroke-width="7.5"/></svg>Gemi</a>
     <nav aria-label="Main">
       <a href="features.html">Features</a>
       <a href="pricing.html">Pricing</a>
       <a href="support.html">Support</a>
     </nav>
+    <a class="button small" href="pricing.html">See pricing</a>
   </div>
 </header>
 <main id="main">
 <section class="hero wrap">
-  <h1>Help ChatGPT, Claude, Gemini and Bing AI suggest your store</h1>
-  <p>Gemi is an AI SEO and AEO app for Shopify. It fixes the product data AI assistants read, tells Bing when your products change, and shows you when an assistant names your store.</p>
-  <p class="actions"><a class="button" href="pricing.html">See plans and prices</a></p>
-  <p class="status">Coming soon to the Shopify App Store</p>
-</section>
-<section class="wrap split">
   <div>
-    <h2>An assistant can only repeat what it can read</h2>
-    <p>If a product has a one-line description and no category, an assistant has little to match against a shopper's question. Gemi scans every active product, scores the catalog out of 100 and lists the gaps that cost you most.</p>
-    <p>For descriptions, page titles, meta descriptions and alt text, Gemi can write a draft from the product's own details. You edit it, then apply it. Nothing in your store changes before that.</p>
-    <p><a href="features.html#readiness">How the score works</a></p>
+    <p class="kind">AI SEO and AEO app for Shopify</p>
+    <h1>Help ChatGPT, Claude, Gemini and Bing AI suggest your store</h1>
+    <p>Gemi fixes the product data AI assistants read, tells Bing when your products change, and shows you when an assistant names your store.</p>
+    <p class="actions"><a class="button" href="pricing.html">See plans and prices</a> <a class="more" href="features.html">See all features</a></p>
+    <p class="status">Coming soon to the Shopify App Store. 7-day free trial on every plan.</p>
   </div>
-  <div class="table-scroll">
-  <table class="record">
-    <caption>One product, before and after its fixes (example)</caption>
-    <thead><tr><th scope="col">Field</th><th scope="col">Before</th><th scope="col">After</th></tr></thead>
-    <tbody>
-      <tr><th scope="row">Description</th><td>Nice big mug.</td><td><mark class="you">Hand-thrown 350 ml stoneware mug with a double wall. Matte blue glaze, dishwasher safe.</mark></td></tr>
-      <tr><th scope="row">Category</th><td class="empty">Missing</td><td><mark class="you">Mugs</mark></td></tr>
-      <tr><th scope="row">Image alt text</th><td class="empty">Missing</td><td><mark class="you">Blue matte stoneware mug on a wooden table</mark></td></tr>
-      <tr><th scope="row">Page title</th><td class="empty">Missing</td><td><mark class="you">Double-walled stoneware mug, 350 ml</mark></td></tr>
-      <tr><th scope="row">Price</th><td>$38</td><td>$38</td></tr>
-    </tbody>
-  </table>
+  <div>
+    <div class="screen " role="img" aria-label="Gemi's Home page with sample data: an AI Readiness score of 69 out of 100, 248 products scanned, 6 open fixes, 412 AI visits, and a list of top fixes.">
+      <div class="screen-top" aria-hidden="true"><b>Gemi</b><span>Home</span></div>
+      <div class="screen-body" aria-hidden="true">
+        <div class="tiles four">
+        <div class="tile wide"><span>AI Readiness</span><strong>69 <small>/ 100</small> <i class="badge warn">Needs work</i></strong><span class="bar-track"><span class="bar-fill warn" style="width:69%"></span></span></div>
+        <div class="tile"><span>Products scanned</span><strong>248</strong></div>
+        <div class="tile"><span>Open fixes</span><strong>6</strong></div>
+        <div class="tile"><span>AI visits (30 days)</span><strong>412</strong></div>
+        </div>
+        <h4>Top fixes</h4>
+        <div class="fix"><div><b>Turn on structured data</b> <i class="badge warn">Store setup</i><br><span>Takes about 10 seconds in the theme editor.</span></div><em>Turn on</em></div>
+        <div class="fix"><div><b>Product descriptions are too short</b> <i class="badge info">Products</i><br><span>190 products, costs about 9 points</span></div><em>Fix with AI</em></div>
+        <div class="fix"><div><b>Products have no Shopify category</b> <i class="badge info">Products</i><br><span>160 products, costs about 6 points</span></div><em>View products</em></div>
+        <div class="fix"><div><b>Products have no meta description</b> <i class="badge info">Products</i><br><span>205 products, costs about 5 points</span></div><em>Fix with AI</em></div>
+      </div>
+    </div>
+    <p class="sample">Sample data</p>
   </div>
 </section>
 
 <section class="wrap">
-  <div>
-    <h2>How it works</h2>
-    <ol class="steps">
-      <li><h3>Scan</h3><p>Gemi reads your active products and checks your store setup, including whether <code>robots.txt</code> blocks AI crawlers.</p></li>
-      <li><h3>Fix</h3><p>Work down the list, starting with the gaps that cost the most points. Turn on structured data in one step.</p></li>
-      <li><h3>Ask</h3><p>Pick the questions shoppers ask. Gemi puts them to the assistants through the month and records who gets named.</p></li>
-      <li><h3>Measure</h3><p>See visits, orders and revenue from each assistant, as daily totals.</p></li>
-    </ol>
+  <h2>Everything for AI search, inside your Shopify admin</h2>
+  <ul class="grid">
+    <li><a href="features.html#readiness"><svg class="icon" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 18a8 8 0 1 1 16 0"/><path d="M12 18l4-6"/></svg><h3>AI Readiness score</h3><p>A score out of 100, with the gaps that cost you most at the top.</p></a></li>
+    <li><a href="features.html#fixes"><svg class="icon" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l1-4L16 5l3 3L8 19z"/><path d="M14 7l3 3"/></svg><h3>AI product fixes</h3><p>Drafts for descriptions, titles, meta descriptions and alt text. You approve each one.</p></a></li>
+    <li><a href="features.html#structured-data"><svg class="icon" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 6l-5 6 5 6"/><path d="M16 6l5 6-5 6"/></svg><h3>Structured data</h3><p>Prices, stock, brand and ratings in a format AI and Google can read.</p></a></li>
+    <li><a href="features.html#visibility"><svg class="icon" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6"/><path d="M20 20l-4.5-4.5"/></svg><h3>AI visibility tracking</h3><p>See whether ChatGPT, Gemini, Claude and Perplexity name your store.</p></a></li>
+    <li><a href="features.html#traffic"><svg class="icon" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h16"/><path d="M7 16v-4"/><path d="M12 16V6"/><path d="M17 16V9"/></svg><h3>AI traffic and revenue</h3><p>Visits, orders and revenue from eight AI assistants.</p></a></li>
+    <li><a href="features.html#bing"><svg class="icon" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.5-5.8"/><path d="M20 3v4h-4"/></svg><h3>Bing and Copilot</h3><p>Bing hears about changed products within minutes.</p></a></li>
+    <li><a href="features.html#accuracy"><svg class="icon" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5c0 5-3 8-7 10-4-2-7-5-7-10V6z"/><path d="M9 12l2 2 4-4"/></svg><h3>Accuracy Guard</h3><p>Flags wrong prices, stock and return policies in AI answers.</p></a></li>
+    <li><a href="features.html#content"><svg class="icon" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h9l4 4v14H6z"/><path d="M9 12h7"/><path d="M9 16h5"/></svg><h3>Content studio</h3><p>Drafts FAQ pages and buying guides from your own products.</p></a></li>
+    <li><a href="features.html#feed"><svg class="icon" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16"/><path d="M4 12h16"/><path d="M4 18h10"/></svg><h3>ChatGPT product feed</h3><p>Your catalog in OpenAI's format, rebuilt every night.</p></a></li>
+  </ul>
+</section>
+
+<section class="band">
+  <div class="wrap pair">
+    <div>
+      <h2>Fix what AI can't read</h2>
+      <p>Gemi scans every active product and checks your store setup. You get one list, with the biggest gaps first.</p>
+      <p>For missing or short text, Gemi writes a draft from the product's own details. You edit it, then apply it. Nothing in your store changes before that.</p>
+      <p><a class="more" href="features.html#readiness">How the score works</a></p>
+    </div>
+    <div><div class="screen " role="img" aria-label="Gemi's draft review page with sample data: AI drafts for two short product descriptions, each with Apply and Dismiss buttons, and a button to apply all drafts.">
+      <div class="screen-top" aria-hidden="true"><b>Gemi</b><span>Product descriptions are too short</span></div>
+      <div class="screen-body" aria-hidden="true">
+        <div class="head"><h4>AI drafts</h4><em class="dark">Apply all 2</em></div>
+        <p class="note">Nothing changes in your store until you click Apply.</p>
+        <div class="tile draft"><b>Blue stoneware mug</b><p>Hand-thrown 350 ml stoneware mug with a double wall. Matte blue glaze, dishwasher safe. A good size for filter coffee or tea.</p><div class="btns"><em class="dark">Apply</em><em>Dismiss</em></div></div>
+        <div class="tile draft"><b>Oak serving board</b><p>Solid oak board, 40 x 20 cm, finished with food-safe oil. Use it for bread or cheese. Wipe clean and oil it now and then.</p><div class="btns"><em class="dark">Apply</em><em>Dismiss</em></div></div>
+      </div>
+    </div><p class="sample">Sample data</p></div>
   </div>
 </section>
 
-<section class="wrap">
-  <div class="split">
+<section class="wrap pair flip">
+  <div>
+    <h2>See which assistants name your store</h2>
+    <p>Add the questions your shoppers ask. Gemi asks each assistant through the month and records whether you were mentioned, your place in the list and the sources used.</p>
+    <p>On Growth and Pro, you also see which other brands were named, and Accuracy Guard flags wrong prices and policies.</p>
+    <p><a class="more" href="features.html#visibility">How tracking works</a></p>
+  </div>
+  <div><div class="screen " role="img" aria-label="Gemi's AI visibility page with sample data: how often ChatGPT, Gemini, Perplexity and Claude mention the store, and results for three tracked questions.">
+      <div class="screen-top" aria-hidden="true"><b>Gemi</b><span>AI visibility</span></div>
+      <div class="screen-body" aria-hidden="true">
+        <h4>How often AI mentions your store (last 30 days)</h4>
+        <div class="tiles four">
+        <div class="tile"><span>ChatGPT</span><strong>36%</strong><span class="bar-track"><span class="bar-fill " style="width:36%"></span></span><span>18 of 50 answers</span></div>
+        <div class="tile"><span>Gemini</span><strong>22%</strong><span class="bar-track"><span class="bar-fill " style="width:22%"></span></span><span>11 of 50 answers</span></div>
+        <div class="tile"><span>Perplexity</span><strong>48%</strong><span class="bar-track"><span class="bar-fill " style="width:48%"></span></span><span>24 of 50 answers</span></div>
+        <div class="tile"><span>Claude</span><strong>18%</strong><span class="bar-track"><span class="bar-fill " style="width:18%"></span></span><span>9 of 50 answers</span></div>
+        </div>
+        <h4>Tracked prompts</h4>
+        <table><tr><th>Prompt</th><th>ChatGPT</th><th>Perplexity</th></tr>
+        <tr><td>Best handmade coffee mug?</td><td><i class="badge ok">Mentioned #2</i></td><td><i class="badge ok">Mentioned #1</i></td></tr>
+        <tr><td>Stoneware dinner set for a wedding gift?</td><td><i class="badge bad">Not mentioned</i></td><td><i class="badge ok">Mentioned #3</i></td></tr>
+        <tr><td>Where to buy small batch pottery online?</td><td><i class="badge bad">Not mentioned</i></td><td><i class="badge bad">Not mentioned</i></td></tr></table>
+      </div>
+    </div><p class="sample">Sample data</p></div>
+</section>
+
+<section class="band">
+  <div class="wrap pair">
     <div>
       <h2>Know which assistant sends buyers</h2>
-      <p>Gemi counts visits that arrive from eight AI assistants, and the orders those visitors place within 30 days. It runs only for shoppers who allow analytics, and it never stores their names, emails or addresses.</p>
-      <p><a href="features.html#traffic">More on AI traffic</a></p>
+      <p>Gemi counts visits from ChatGPT, Perplexity, Gemini, Copilot, Claude, DeepSeek, Grok and Meta AI, and the orders those visitors place within 30 days.</p>
+      <p>It counts only shoppers who allow analytics, and never stores their names, emails or addresses.</p>
+      <p><a class="more" href="features.html#traffic">More on AI traffic</a></p>
     </div>
-    <ul class="names">
-      <li>ChatGPT</li><li>Perplexity</li><li>Gemini</li><li>Copilot</li><li>Claude</li><li>DeepSeek</li><li>Grok</li><li>Meta AI</li>
-    </ul>
+    <div><div class="screen " role="img" aria-label="Gemi's AI traffic section with sample data: visits, orders and revenue from ChatGPT, Perplexity, Gemini, Copilot and Claude.">
+      <div class="screen-top" aria-hidden="true"><b>Gemi</b><span>Home</span></div>
+      <div class="screen-body" aria-hidden="true">
+        <h4>Shoppers from AI assistants (last 30 days)</h4>
+        <div class="tiles three">
+        <div class="tile"><span>Visits</span><strong>412</strong></div>
+        <div class="tile"><span>Orders</span><strong>15</strong></div>
+        <div class="tile"><span>Revenue</span><strong>$949.00</strong></div>
+        </div>
+        <table class="num"><tr><th>Assistant</th><th>Visits</th><th>Orders</th><th>Revenue</th></tr>
+        <tr><td>ChatGPT</td><td>231</td><td>9</td><td>$612.00</td></tr>
+        <tr><td>Perplexity</td><td>84</td><td>3</td><td>$187.00</td></tr>
+        <tr><td>Gemini</td><td>52</td><td>2</td><td>$96.00</td></tr>
+        <tr><td>Copilot</td><td>31</td><td>1</td><td>$54.00</td></tr>
+        <tr><td>Claude</td><td>14</td><td>0</td><td>$0.00</td></tr></table>
+      </div>
+    </div><p class="sample">Sample data</p></div>
   </div>
 </section>
 
-<section class="wrap split">
-  <div>
-    <h2>Pricing</h2>
-    <p>Every plan starts with a 7-day free trial. Shopify handles the billing, so Gemi appears on your normal Shopify invoice.</p>
-    <p><a href="pricing.html">Compare what each plan includes</a></p>
+<section class="wrap">
+  <h2>Pricing</h2>
+  <p>Every plan starts with a 7-day free trial. Shopify adds Gemi to your normal bill.</p>
+  <div class="plans">
+    <div class="plan">
+      
+      <h3>Starter</h3>
+      <p class="price">$19<small> a month</small></p>
+      <p>For new stores getting ready for AI search.</p>
+      <dl>
+        <div><dt>AI assistants</dt><dd>3</dd></div>
+        <div><dt>Tracked questions</dt><dd>10</dd></div>
+        <div><dt>Model-only checks</dt><dd>100 a month</dd></div>
+        <div><dt>Live checks</dt><dd>10 a month</dd></div>
+        <div><dt>AI product drafts</dt><dd>50 a month</dd></div>
+      </dl>
+      <p class="incl">Includes:</p>
+      <ul>
+        <li>AI Readiness score and fix list</li>
+        <li>Structured data (JSON-LD) for products</li>
+        <li>llms.txt, agents.md and robots.txt checks</li>
+        <li>IndexNow submissions for changed products</li>
+        <li>AI traffic and revenue by assistant</li>
+      </ul>
+    </div>
+    <div class="plan main">
+      <p class="popular">Most popular</p>
+      <h3>Growth</h3>
+      <p class="price">$49<small> a month</small></p>
+      <p>For stores that want regular AI visibility tracking.</p>
+      <dl>
+        <div><dt>AI assistants</dt><dd>4</dd></div>
+        <div><dt>Tracked questions</dt><dd>25</dd></div>
+        <div><dt>Model-only checks</dt><dd>250 a month</dd></div>
+        <div><dt>Live checks</dt><dd>25 a month</dd></div>
+        <div><dt>AI product drafts</dt><dd>200 a month</dd></div>
+        <div><dt>Content drafts</dt><dd>20 a month</dd></div>
+      </dl>
+      <p class="incl">Everything in Starter, plus:</p>
+      <ul>
+        <li>Competitors and sources in AI answers</li>
+        <li>Content studio for FAQ pages and buying guides</li>
+        <li>Accuracy Guard: flags wrong prices and policies in AI answers</li>
+      </ul>
+    </div>
+    <div class="plan">
+      
+      <h3>Pro</h3>
+      <p class="price">$129<small> a month</small></p>
+      <p>For larger catalogs and multiple markets.</p>
+      <dl>
+        <div><dt>AI assistants</dt><dd>4</dd></div>
+        <div><dt>Tracked questions</dt><dd>100</dd></div>
+        <div><dt>Model-only checks</dt><dd>1,000 a month</dd></div>
+        <div><dt>Live checks</dt><dd>75 a month</dd></div>
+        <div><dt>AI product drafts</dt><dd>1,000 a month</dd></div>
+        <div><dt>Content drafts</dt><dd>80 a month</dd></div>
+      </dl>
+      <p class="incl">Everything in Growth, plus:</p>
+      <ul>
+        <li>Track AI answers in multiple markets and languages</li>
+        <li>ChatGPT product feed (OpenAI format)</li>
+        <li>Priority support</li>
+      </ul>
+    </div>
   </div>
-  <ul class="plan-list">
-    <li><span class="p-name">Starter</span><span class="p-for">For new stores getting ready for AI search</span><span class="p-price">$19<small> a month</small></span></li>
-    <li><span class="p-name">Growth</span><span class="p-for">For stores that want regular AI visibility tracking</span><span class="p-price">$49<small> a month</small></span></li>
-    <li><span class="p-name">Pro</span><span class="p-for">For larger catalogs and multiple markets</span><span class="p-price">$129<small> a month</small></span></li>
-  </ul>
+  <p><a class="more" href="pricing.html">Compare all plan features</a></p>
 </section>
 
 <section class="wrap split faq-section">
@@ -221,7 +343,7 @@
 </main>
 <footer class="site-footer">
   <div class="wrap foot">
-    <p class="foot-about"><a class="logo" href="index.html" aria-label="Gemi home">Gemi</a><br>AI SEO and AEO for Shopify stores.</p>
+    <p class="foot-about"><a class="logo" href="index.html" aria-label="Gemi home"><svg viewBox="0 0 64 64" width="28" height="28" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#FF8A2B"/><path d="M46 22.5A16.5 16.5 0 1 0 48.5 34H34" fill="none" stroke="#1C1917" stroke-width="7.5"/></svg>Gemi</a><br>AI SEO and AEO for Shopify stores.</p>
     <nav aria-label="Footer">
       <a href="features.html">Features</a>
       <a href="pricing.html">Pricing</a>
