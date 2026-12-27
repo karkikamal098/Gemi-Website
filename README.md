@@ -2,19 +2,33 @@
 
 The public website for GemiGPT, a Shopify app (full app name: Gemi: ChatGPT Claude SEO AEO). Live address: https://www.gemigpt.com
 
-Plain HTML and CSS, no scripts. There is nothing to install or build: edit a file, then push it.
+Plain HTML and CSS, no scripts. One script, `tools/build.mjs`, writes all the pages, `sitemap.xml`, `robots.txt` and `llms.txt`.
+
+## Changing the site
+
+1. Change the text in `tools/build.mjs`, not in the `.html` files. The next build writes those files again, so edits made in them are lost.
+2. Build, with the folder of the app repo in `GEMI_APP` (needs Node 22 or later):
+
+   ```
+   GEMI_APP=../gemi-app node --experimental-strip-types tools/build.mjs
+   ```
+
+3. When a page's content changes, change its date in `UPDATED` at the top of the script. The sitemap uses it.
+4. Commit and push. Vercel puts it live.
+
+Styles are in `assets/style.css`, which you edit directly.
 
 ## Hosting on Vercel
 
-Import this repo in Vercel with the framework preset "Other" and no build command. Every push to `main` then goes live by itself. `vercel.json` sets caching and security headers; `.vercelignore` keeps this README off the public site. `www.gemigpt.com` is the main domain; `gemigpt.com` redirects to it.
+Import this repo in Vercel with the framework preset "Other" and no build command. Every push to `main` then goes live by itself. `vercel.json` sets caching and security headers; `.vercelignore` keeps this README and `tools/` off the public site. `www.gemigpt.com` is the main domain; `gemigpt.com` redirects to it.
 
 ## Before the App Store launch
 
-When the App Store listing is live, search for "Coming soon to the Shopify App Store" and replace it with a link to the listing (`index.html`, `pricing.html`, `llms.txt`).
+When the App Store listing is live, search for "Coming soon to the Shopify App Store" and replace it with a link to the listing in `tools/build.mjs`, then build.
 
 ## Keep in step with the app
 
-- Prices and limits come from `app/lib/plans.ts` in the app repo. They appear in `pricing.html`, `index.html` and `llms.txt`.
+- Prices and limits come from `app/lib/plans.ts` in the app repo. The build reads them from there, so build again when they change.
 - The privacy policy matches `app/lib/legal/privacy.ts`, plus a short section about this website. Use the same details in the app's `.env`: `LEGAL_NAME`, `LEGAL_ADDRESS` and `SUPPORT_EMAIL`.
 
 ## App screens on the home page
@@ -29,6 +43,7 @@ Public addresses have no `.html`: `features.html` is served at `/features`. `cle
 | --- | --- |
 | `index.html`, `features.html`, `pricing.html`, `support.html` | Main pages |
 | `privacy.html`, `terms.html`, `404.html` | Legal and error pages |
+| `tools/build.mjs` | Writes the pages; change text here |
 | `assets/style.css` | All styles |
 | `sitemap.xml`, `robots.txt`, `llms.txt` | For search engines and AI crawlers |
 

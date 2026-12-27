@@ -1,6 +1,6 @@
 # GemiGPT
 
-> GemiGPT is an AI SEO and AEO app for Shopify. Improve your Shopify store's visibility in ChatGPT, Claude, Gemini, Perplexity, Copilot and other AI assistants. GemiGPT fixes product data and tracks mentions.
+> GemiGPT is a Shopify app by GEMI LLC. It scores a store's products for AI search, drafts missing product text for the merchant to approve, and tracks whether ChatGPT, Gemini, Perplexity and Claude name the store.
 
 Full app name: Gemi: ChatGPT Claude SEO AEO. Status: coming soon to the Shopify App Store.
 
