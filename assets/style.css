@@ -73,7 +73,7 @@ mark { background: none; color: inherit; }
 
 /* App pictures */
 .shot, .shot img { display: block; width: 100%; height: auto; }
-.shot img { border-radius: 14px; }
+.shot img { border-radius: 14px; outline: 1px solid rgb(80 35 0 / 0.12); outline-offset: -1px; }
 
 /* Sections */
 main > section.wrap:not(.hero) { margin-top: var(--gap); }
