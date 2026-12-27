@@ -1,12 +1,12 @@
 # GemiGPT website
 
-The public website for GemiGPT, a Shopify app (full app name: Gemi: ChatGPT Claude SEO AEO). Live address: https://gemigpt.com
+The public website for GemiGPT, a Shopify app (full app name: Gemi: ChatGPT Claude SEO AEO). Live address: https://www.gemigpt.com
 
 Plain HTML and CSS, no scripts. There is nothing to install or build: edit a file, then push it.
 
 ## Hosting on Vercel
 
-Import this repo in Vercel with the framework preset "Other" and no build command. Every push to `main` then goes live by itself. `vercel.json` sets caching and security headers; `.vercelignore` keeps this README off the public site. Add `gemigpt.com` under the project's Domains settings.
+Import this repo in Vercel with the framework preset "Other" and no build command. Every push to `main` then goes live by itself. `vercel.json` sets caching and security headers; `.vercelignore` keeps this README off the public site. `www.gemigpt.com` is the main domain; `gemigpt.com` redirects to it.
 
 ## Before the App Store launch
 

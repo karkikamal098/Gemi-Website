@@ -13,8 +13,8 @@ GemiGPT does not guarantee that an AI assistant will recommend a store.
 
 ## Pages
 
-- [Features](https://gemigpt.com/features.html): what each feature does and which plans include it
-- [Pricing](https://gemigpt.com/pricing.html): plan comparison, trial limits and billing
-- [Support](https://gemigpt.com/support.html): contact and common questions
-- [Privacy policy](https://gemigpt.com/privacy.html)
-- [Terms of service](https://gemigpt.com/terms.html)
+- [Features](https://www.gemigpt.com/features.html): what each feature does and which plans include it
+- [Pricing](https://www.gemigpt.com/pricing.html): plan comparison, trial limits and billing
+- [Support](https://www.gemigpt.com/support.html): contact and common questions
+- [Privacy policy](https://www.gemigpt.com/privacy.html)
+- [Terms of service](https://www.gemigpt.com/terms.html)
