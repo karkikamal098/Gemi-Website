@@ -1,6 +1,6 @@
 # Gemi website
 
-The public website for Gemi, a Shopify app for AI search visibility. Live address: https://gemigpt.com
+The public website for the Shopify app Gemi: ChatGPT Claude SEO AEO. Live address: https://gemigpt.com
 
 Plain HTML and CSS with one small script. There is nothing to install or build: edit a file, push it, and upload the folder to any web host.
 

@@ -58,6 +58,7 @@ mark { background: none; color: inherit; }
 .fine { grid-column: 1 / -1; color: var(--quiet); font-size: 0.9rem; max-width: 80ch; }
 
 /* Home hero */
+.hero h1 { font-size: clamp(2.4rem, 5.6vw, 4.5rem); }
 .hero { background: var(--yellow); padding: clamp(2rem, 5vw, 4rem) 0 clamp(9rem, 16vw, 13.5rem); color: var(--ink); }
 .hero-top { display: grid; grid-template-columns: 7fr 4fr; gap: 2rem clamp(2rem, 6vw, 5rem); align-items: end; }
 .hero-side p { font-size: 1.125rem; line-height: 1.5; }

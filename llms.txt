@@ -1,6 +1,6 @@
 # Gemi
 
-> Gemi is a Shopify app that shows what ChatGPT, Gemini, Claude and Perplexity say about your store, and helps you fix the product data they read.
+> Gemi is an AI SEO and AEO app for Shopify. It helps ChatGPT, Claude, Gemini and Bing AI suggest your store, and shows you what assistants say about it.
 
 App Store name: Gemi: ChatGPT Claude SEO AEO. Status: coming soon to the Shopify App Store.
 
